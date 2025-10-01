@@ -1,0 +1,8 @@
+version: '3.8'
+
+services:
+  panda-pet:
+    image: joaopedrot1912/panda-pet:latest
+    ports:
+      - "80:80"
+    restart: unless-stopped
